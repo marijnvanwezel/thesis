@@ -4,7 +4,7 @@ This repository contains the artifacts of my master thesis "A logic for reasonin
 
 ### Rocq development
 
-This version is known to compile with:
+The Rocq development is known to compile with:
 
 - Rocq version 9.1.0
 - OCaml version 4.14.1
@@ -24,7 +24,7 @@ opam pin add --kind version rocq-iris-heap-lang "dev.2025-11-19.0.ddfb616b"
 
 To build the project, run `make -jN`, where `N` is the number of CPU cores to use.
 
-## Directory structure
+### Directory structure
 
 * The [theories/mailbox](theories/mailbox) directory contains the implementation of mailboxes and the proof rules (chapter 4).
   + The implementation of mailboxes and the proof rules are given in [mailbox.v](theories/mailbox/mailbox.v) (section 4.2).
